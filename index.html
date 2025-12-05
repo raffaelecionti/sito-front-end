@@ -1,0 +1,79 @@
+ <!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ristorante La Buona Tavola</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">La Buona Tavola</h1>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Apri menu">☰</button>
+      <nav id="main-nav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">Chi Siamo</a>
+        <a href="annunci.html">Menu</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Benvenuti a La Buona Tavola</h2>
+          <p>Tradizione italiana, ingredienti freschi e piatti fatti con amore.</p>
+          <a class="btn" href="annunci.html">Scopri il Menu</a>
+        </div>
+        <div class="hero-image">
+          <!-- immagine via Unsplash -->
+          <img class="piatto-img"  src="./media/piatto tipico.jfif" alt="Piatto del ristorante">
+        </div>
+      </div>
+    </section>
+
+    <section class="intro container">
+      <h3>I nostri punti di forza</h3>
+      <div class="grid-3">
+        <div class="card">
+          <h4>Ingredienti locali</h4>
+          <p>Cooperative locali, materie prime di stagione e filiera corta.</p>
+        </div>
+        <div class="card">
+          <h4>Chef esperto</h4>
+          <p>Ricette tradizionali reinterpretate con creatività.</p>
+        </div>
+        <div class="card">
+          <h4>Ambiente accogliente</h4>
+          <p>Locale intimo, atmosfera familiare e servizio curato.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured container">
+      <h3>Piatti consigliati</h3>
+      <div class="grid-3" id="featured-dishes">
+        <!-- riempito da annunci.js -->
+      </div>
+    </section>
+
+    <section class="reservation container" id="contatti">
+      <h3>Prenotazioni & Contatti</h3>
+      <p>Telefono: <strong>+39 012 345 6789</strong> — Email: <strong>info@labuonatavola.it</strong></p>
+      <p>Orari: Lun-Ven 12:00–15:00 • 19:00–23:00 — Sab-Dom 19:00–23:30</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> La Buona Tavola — Via de Angelis 12, Alessandria</p>
+    </div>
+  </footer>
+
+  <script src="annunci.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+ <!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu - La Buona Tavola</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="annunci.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">La Buona Tavola</h1>
+      <button id="nav-toggle-3" class="nav-toggle" aria-label="Apri menu">☰</button>
+      <nav id="main-nav-3" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">Chi Siamo</a>
+        <a href="annunci.html">Menu</a>
+        <a href="index.html#contatti">Contatti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Il nostro Menu</h2>
+      <p>Piatti preparati con prodotti di stagione. Qui sotto trovi una selezione dei nostri piatti.</p>
+      <div id="menu-list" class="grid-3">
+        <!-- riempito dinamicamente da annunci.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year-3"></span> La Buona Tavola — Prenota: +39 012 345 6789</p>
+    </div>
+  </footer>
+</body>
+</html>

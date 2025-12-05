@@ -1,0 +1,63 @@
+ /* Reset semplice */
+* {box-sizing: border-box; margin: 0; padding: 0;}
+:root {
+  --bg: #faf7f3;
+  --accent: #b33;
+  --muted: #666;
+  --card: #fff;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: #222;
+  line-height: 1.5;
+}
+
+.piatto-img{
+  width: 100%;
+  border-radius: 8px;
+  height: auto;
+  object-fit: cover;
+  
+}
+
+/* Container */
+.container { width: 90%; max-width: 1100px; margin: 0 auto; }
+
+/* Header */
+.site-header { background: #2b2b2b; color: #fff; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+.logo { font-size: 1.4rem; letter-spacing: 0.5px; }
+.main-nav { display: flex; gap: 18px; }
+.main-nav a { color: #fff; text-decoration: none; font-weight: 600; }
+.nav-toggle { display: none; background: transparent; border: none; color: #fff; font-size: 1.4rem; }
+
+/* Hero */
+.hero { padding: 30px 0; }
+.hero-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center; }
+.hero-text h2 { font-size: 2rem; color: var(--accent); margin-bottom: 8px; }
+.hero-text p { color: var(--muted); margin-bottom: 12px; }
+.btn { display: inline-block; background: var(--accent); color: #fff; padding: 10px 16px; border-radius: 6px; text-decoration: none; font-weight: 700; }
+
+/* Image */
+.hero-image img { width: 100%; height: auto; border-radius: 8px; display:block; }
+
+/* Griglie e card */
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 16px; }
+.card { background: var(--card); padding: 14px; border-radius: 8px; box-shadow: 0 6px 14px rgba(0,0,0,0.06); }
+.card img { width: 100%; border-radius: 6px; height: 160px; object-fit: cover; margin-bottom: 8px; }
+
+/* Footer */
+.site-footer { background: #1f1f1f; color: #fff; padding: 18px 0; margin-top: 30px; text-align:center; }
+
+/* Responsive */
+@media (max-width: 880px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .grid-3 { grid-template-columns: 1fr 1fr; }
+  .nav-toggle { display: inline-block; }
+  .main-nav { position: absolute; top: 64px; right: 12px; background: #333; flex-direction: column; padding: 12px; display: none; border-radius: 8px; }
+  .main-nav.show { display: flex; }
+}
+@media (max-width: 520px) {
+  .grid-3 { grid-template-columns: 1fr; }
+}
